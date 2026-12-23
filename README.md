@@ -38,8 +38,6 @@ Yalnızca Türkçe okur. Kurallı ses üretimi olduğu için insan gibi değil, 
 - `sesler/`: hazır örnekler, metinleri `metadata.csv` içinde
 - `index.html`: deneme sayfası (`npx serve .` ile yerelde açılır)
 
-Sesler [Hugging Face](https://huggingface.co/CaYatur/Tizemi-Kovaru)'te de var.
-
 ## Lisans
 
 Kod: MIT. Sesler ve ses ayarları: CC BY 4.0, "Tizemi & Kovaru, Çağan Turgut". Çizimler: CC BY 4.0. Geist yazı tipi: [OFL](assets/OFL-Geist.txt). Ayrıntı: [LICENSE.md](LICENSE.md).

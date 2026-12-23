@@ -34,7 +34,7 @@ Turkish only. It sounds like a character, not like a human, and some words may n
 - `sesler/`: ready samples, with their texts in `metadata.csv`
 - `index.html`: the demo page (open locally with `npx serve .`)
 
-The voices are also on [Hugging Face](https://huggingface.co/CaYatur/Tizemi-Kovaru). Make songs with them in [Hece](https://cayatur.github.io/Hece/).
+Make songs with them in [Hece](https://cayatur.github.io/Hece/).
 
 ## License
 

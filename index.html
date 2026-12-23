@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Tizemi &amp; Kovaru: sesler</title>
+<meta name="description" content="Bir cümle yaz, Tizemi ya da Kovaru söylesin. Ses tarayıcında üretilir."><meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23dc2626'/%3E%3Cpath fill='%23fff' d='M12 26h8v12h-8zM28 14h8v36h-8zM44 22h8v20h-8z'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/tizemi.webp"><link rel="stylesheet" href="sayfa.css"></head>
+<body data-kim="tizemi"><main><section class="yazi"><header><h1 id="ad">Tizemi</h1><a id="dil"></a></header>
+<div class="sec" id="kim" role="group"></div>
+<label for="metin" data-t="metin"></label><textarea id="metin" rows="3" maxlength="240" spellcheck="false" lang="tr"></textarea>
+<h2 data-t="hal"></h2><div class="sec" id="hal" role="group"></div>
+<div class="sira"><button class="ana" id="soyle" type="button"></button><button class="yan" id="indir" type="button" data-t="indir" disabled></button></div><p id="st" role="status"></p>
+<h2 data-t="ornek"></h2><div id="ornek"></div>
+<p class="alt"><a href="https://github.com/CaYatur/Tizemi-Kovaru-Ses">GitHub</a><a href="https://cayatur.github.io/Hece/" data-t="hece"></a><a id="krk"></a></p></section>
+<section class="sahne" aria-hidden="true"><i></i><img id="resim" src="assets/tizemi.webp" alt=""><canvas id="dalga"></canvas></section></main>
+<script type="module" src="sayfa.js"></script></body></html>
